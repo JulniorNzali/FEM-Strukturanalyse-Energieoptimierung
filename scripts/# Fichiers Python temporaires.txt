@@ -1,0 +1,11 @@
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichiers de données volumineux
+data/*.csv
+
+# Environnements virtuels
+venv/
+env/

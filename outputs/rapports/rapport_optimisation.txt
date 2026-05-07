@@ -1,0 +1,28 @@
+============================================================
+RAPPORT D'OPTIMISATION ENERGETIQUE
+ENERGIEOPTIMIERUNGSBERICHT
+Date: 07/05/2026
+============================================================
+
+Cout total actuel    : 6456.47 EUR
+Economies potentielles: 1076.72 EUR
+Cout apres optimisation: 5379.75 EUR
+Reduction totale      : 16.7%
+
+RECOMMANDATIONS:
+
+1. [HAUTE / HOCH]
+   FR: Optimiser la Presse hydraulique (48.6% de la conso) par maintenance preventive et variateur de vitesse
+   DE: Optimierung der Hydraulikpresse (48,6% des Verbrauchs) durch vorbeugende Wartung und Frequenzumrichter
+
+2. [HAUTE / HOCH]
+   FR: Decaler 20% de la production vers les heures creuses (20h-08h) pour reduire le cout tarifaire
+   DE: 20% der Produktion in Niedertarifzeiten (20h-08h) verlagern zur Kostensenkung
+
+3. [MOYENNE / MITTEL]
+   FR: Installer un systeme de veille intelligente la nuit pour reduire la consommation de 50%
+   DE: Intelligentes Nachtabsenkungssystem installieren zur Verbrauchsreduzierung um 50%
+
+4. [MOYENNE / MITTEL]
+   FR: Installer des capteurs IoT sur toutes les machines pour surveillance en temps reel
+   DE: IoT-Sensoren an allen Maschinen installieren fuer Echtzeit-Uberwachung
